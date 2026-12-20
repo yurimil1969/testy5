@@ -1,2 +1,3 @@
 podzielnosc|Wielokrotności, dzielniki, NWW, NWD i podzielność
 ulamkizwykle1|Ułamki zwykłe - cz. 1
+ulamkizwykle2|Ułamki zwykłe - cz. 2
