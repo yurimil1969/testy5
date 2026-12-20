@@ -1,0 +1,870 @@
+@ZADANIE ABCD
+@WERSJA 1
+Która liczba jest odwrotnością liczby $$\dfrac{2}{3}$$?
+A: $$\dfrac{3}{2}$$
+B: $$\dfrac{1}{3}$$
+C: $$\dfrac{5}{3}$$
+D: $$\dfrac{2}{3}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 2
+Która liczba jest odwrotnością liczby $$\dfrac{3}{4}$$?
+A: $$\dfrac{1}{4}$$
+B: $$\dfrac{7}{4}$$
+C: $$\dfrac{4}{3}$$
+D: $$\dfrac{3}{4}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 3
+Która liczba jest odwrotnością liczby $$\dfrac{2}{5}$$?
+A: $$\dfrac{3}{5}$$
+B: $$\dfrac{7}{5}$$
+C: $$\dfrac{5}{2}$$
+D: $$\dfrac{2}{5}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 4
+Która liczba jest odwrotnością liczby $$\dfrac{5}{6}$$?
+A: $$\dfrac{5}{6}$$
+B: $$\dfrac{6}{5}$$
+C: $$\dfrac{1}{6}$$
+D: $$\dfrac{11}{6}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 5
+Która liczba jest odwrotnością liczby $$\dfrac{3}{7}$$?
+A: $$\dfrac{4}{7}$$
+B: $$\dfrac{7}{3}$$
+C: $$\dfrac{10}{7}$$
+D: $$\dfrac{3}{7}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 6
+Która liczba jest odwrotnością liczby $$\dfrac{4}{5}$$?
+A: $$\dfrac{1}{5}$$
+B: $$\dfrac{9}{5}$$
+C: $$\dfrac{4}{5}$$
+D: $$\dfrac{5}{4}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 7
+Która liczba jest odwrotnością liczby $$\dfrac{5}{8}$$?
+A: $$\dfrac{8}{5}$$
+B: $$\dfrac{13}{8}$$
+C: $$\dfrac{5}{8}$$
+D: $$\dfrac{3}{8}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 8
+Która liczba jest odwrotnością liczby $$\dfrac{3}{8}$$?
+A: $$\dfrac{5}{8}$$
+B: $$\dfrac{11}{8}$$
+C: $$\dfrac{3}{8}$$
+D: $$\dfrac{8}{3}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 9
+Która liczba jest odwrotnością liczby $$\dfrac{4}{9}$$?
+A: $$\dfrac{5}{9}$$
+B: $$\dfrac{4}{9}$$
+C: $$\dfrac{13}{9}$$
+D: $$\dfrac{9}{4}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 10
+Która liczba jest odwrotnością liczby $$\dfrac{5}{7}$$?
+A: $$\dfrac{12}{7}$$
+B: $$\dfrac{5}{7}$$
+C: $$\dfrac{7}{5}$$
+D: $$\dfrac{2}{7}$$
+POPRAWNA: C
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+Oblicz $$\dfrac{5}{6} \cdot 2$$.
+A: $$\dfrac{5}{3}$$
+B: $$\dfrac{5}{6}$$
+C: $$\dfrac{5}{12}$$
+D: $$\dfrac{17}{6}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 2
+Oblicz $$\dfrac{3}{7} \cdot 3$$.
+A: $$\dfrac{9}{7}$$
+B: $$\dfrac{1}{7}$$
+C: $$\dfrac{24}{7}$$
+D: $$\dfrac{3}{7}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 3
+Oblicz $$\dfrac{4}{5} \cdot 4$$.
+A: $$\dfrac{24}{5}$$
+B: $$\dfrac{1}{5}$$
+C: $$\dfrac{16}{5}$$
+D: $$\dfrac{4}{5}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 4
+Oblicz $$\dfrac{5}{8} \cdot 5$$.
+A: $$\dfrac{1}{8}$$
+B: $$\dfrac{45}{8}$$
+C: $$\dfrac{25}{8}$$
+D: $$\dfrac{5}{8}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 5
+Oblicz $$\dfrac{3}{8} \cdot 2$$.
+A: $$\dfrac{3}{16}$$
+B: $$\dfrac{19}{8}$$
+C: $$\dfrac{3}{4}$$
+D: $$\dfrac{3}{8}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 6
+Oblicz $$\dfrac{4}{9} \cdot 3$$.
+A: $$\dfrac{4}{9}$$
+B: $$\dfrac{31}{9}$$
+C: $$\dfrac{4}{27}$$
+D: $$\dfrac{4}{3}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 7
+Oblicz $$\dfrac{5}{7} \cdot 4$$.
+A: $$\dfrac{33}{7}$$
+B: $$\dfrac{5}{28}$$
+C: $$\dfrac{5}{7}$$
+D: $$\dfrac{20}{7}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 8
+Oblicz $$\dfrac{2}{3} \cdot 5$$.
+A: $$\dfrac{17}{3}$$
+B: $$\dfrac{2}{3}$$
+C: $$\dfrac{2}{15}$$
+D: $$\dfrac{10}{3}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 9
+Oblicz $$\dfrac{3}{4} \cdot 2$$.
+A: $$\dfrac{11}{4}$$
+B: $$\dfrac{3}{4}$$
+C: $$\dfrac{3}{8}$$
+D: $$\dfrac{3}{2}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 10
+Oblicz $$\dfrac{2}{5} \cdot 3$$.
+A: $$\dfrac{17}{5}$$
+B: $$\dfrac{6}{5}$$
+C: $$\dfrac{2}{5}$$
+D: $$\dfrac{2}{15}$$
+POPRAWNA: B
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+Oblicz $$\dfrac{2}{3} : 2$$.
+A: $$\dfrac{2}{3}$$
+B: $$\dfrac{1}{3}$$
+C: $$\dfrac{4}{3}$$
+D: $$\dfrac{2}{7}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 2
+Oblicz $$\dfrac{3}{4} : 3$$.
+A: $$\dfrac{3}{13}$$
+B: $$\dfrac{9}{4}$$
+C: $$\dfrac{3}{4}$$
+D: $$\dfrac{1}{4}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 3
+Oblicz $$\dfrac{2}{5} : 4$$.
+A: $$\dfrac{1}{10}$$
+B: $$\dfrac{8}{5}$$
+C: $$\dfrac{2}{21}$$
+D: $$\dfrac{2}{5}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 4
+Oblicz $$\dfrac{5}{6} : 5$$.
+A: $$\dfrac{5}{6}$$
+B: $$\dfrac{5}{31}$$
+C: $$\dfrac{25}{6}$$
+D: $$\dfrac{1}{6}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 5
+Oblicz $$\dfrac{3}{7} : 2$$.
+A: $$\dfrac{3}{14}$$
+B: $$\dfrac{3}{7}$$
+C: $$\dfrac{6}{7}$$
+D: $$\dfrac{1}{5}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 6
+Oblicz $$\dfrac{4}{5} : 3$$.
+A: $$\dfrac{4}{5}$$
+B: $$\dfrac{4}{15}$$
+C: $$\dfrac{12}{5}$$
+D: $$\dfrac{1}{4}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 7
+Oblicz $$\dfrac{5}{8} : 4$$.
+A: $$\dfrac{5}{8}$$
+B: $$\dfrac{5}{32}$$
+C: $$\dfrac{5}{2}$$
+D: $$\dfrac{5}{33}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 8
+Oblicz $$\dfrac{3}{8} : 5$$.
+A: $$\dfrac{3}{8}$$
+B: $$\dfrac{15}{8}$$
+C: $$\dfrac{3}{41}$$
+D: $$\dfrac{3}{40}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 9
+Oblicz $$\dfrac{4}{9} : 2$$.
+A: $$\dfrac{2}{9}$$
+B: $$\dfrac{8}{9}$$
+C: $$\dfrac{4}{9}$$
+D: $$\dfrac{4}{19}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 10
+Oblicz $$\dfrac{5}{7} : 3$$.
+A: $$\dfrac{5}{7}$$
+B: $$\dfrac{5}{22}$$
+C: $$\dfrac{5}{21}$$
+D: $$\dfrac{15}{7}$$
+POPRAWNA: C
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+Oblicz $$\dfrac{2}{3} \cdot \dfrac{5}{6}$$.
+A: $$\dfrac{4}{5}$$
+B: $$\dfrac{5}{9}$$
+C: $$\dfrac{5}{4}$$
+D: $$\dfrac{9}{5}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 2
+Oblicz $$\dfrac{3}{4} \cdot \dfrac{3}{7}$$.
+A: $$\dfrac{28}{9}$$
+B: $$\dfrac{9}{28}$$
+C: $$\dfrac{7}{4}$$
+D: $$\dfrac{4}{7}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 3
+Oblicz $$\dfrac{2}{5} \cdot \dfrac{4}{5}$$.
+A: $$\dfrac{8}{25}$$
+B: $$2$$
+C: $$\dfrac{25}{8}$$
+D: $$\dfrac{1}{2}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 4
+Oblicz $$\dfrac{5}{6} \cdot \dfrac{5}{8}$$.
+A: $$\dfrac{25}{48}$$
+B: $$\dfrac{48}{25}$$
+C: $$\dfrac{3}{4}$$
+D: $$\dfrac{4}{3}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 5
+Oblicz $$\dfrac{3}{7} \cdot \dfrac{3}{8}$$.
+A: $$\dfrac{56}{9}$$
+B: $$\dfrac{7}{8}$$
+C: $$\dfrac{9}{56}$$
+D: $$\dfrac{8}{7}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 6
+Oblicz $$\dfrac{4}{5} \cdot \dfrac{4}{9}$$.
+A: $$\dfrac{45}{16}$$
+B: $$\dfrac{9}{5}$$
+C: $$\dfrac{5}{9}$$
+D: $$\dfrac{16}{45}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 7
+Oblicz $$\dfrac{5}{8} \cdot \dfrac{5}{7}$$.
+A: $$\dfrac{8}{7}$$
+B: $$\dfrac{25}{56}$$
+C: $$\dfrac{7}{8}$$
+D: $$\dfrac{56}{25}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 8
+Oblicz $$\dfrac{3}{8} \cdot \dfrac{2}{3}$$.
+A: $$4$$
+B: $$\dfrac{9}{16}$$
+C: $$\dfrac{1}{4}$$
+D: $$\dfrac{16}{9}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 9
+Oblicz $$\dfrac{4}{9} \cdot \dfrac{3}{4}$$.
+A: $$\dfrac{1}{3}$$
+B: $$\dfrac{16}{27}$$
+C: $$\dfrac{27}{16}$$
+D: $$3$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 10
+Oblicz $$\dfrac{5}{7} \cdot \dfrac{2}{5}$$.
+A: $$\dfrac{25}{14}$$
+B: $$\dfrac{7}{2}$$
+C: $$\dfrac{2}{7}$$
+D: $$\dfrac{14}{25}$$
+POPRAWNA: C
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+Oblicz $$\dfrac{5}{6} : \dfrac{2}{3}$$.
+A: $$\dfrac{4}{5}$$
+B: $$\dfrac{9}{5}$$
+C: $$\dfrac{5}{9}$$
+D: $$\dfrac{5}{4}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 2
+Oblicz $$\dfrac{3}{7} : \dfrac{3}{4}$$.
+A: $$\dfrac{28}{9}$$
+B: $$\dfrac{4}{7}$$
+C: $$\dfrac{7}{4}$$
+D: $$\dfrac{9}{28}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 3
+Oblicz $$\dfrac{4}{5} : \dfrac{2}{5}$$.
+A: $$\dfrac{8}{25}$$
+B: $$\dfrac{25}{8}$$
+C: $$2$$
+D: $$\dfrac{1}{2}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 4
+Oblicz $$\dfrac{5}{8} : \dfrac{5}{6}$$.
+A: $$\dfrac{48}{25}$$
+B: $$\dfrac{25}{48}$$
+C: $$\dfrac{4}{3}$$
+D: $$\dfrac{3}{4}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 5
+Oblicz $$\dfrac{3}{8} : \dfrac{3}{7}$$.
+A: $$\dfrac{7}{8}$$
+B: $$\dfrac{9}{56}$$
+C: $$\dfrac{8}{7}$$
+D: $$\dfrac{56}{9}$$
+POPRAWNA: A
+@KONIEC
+@WERSJA 6
+Oblicz $$\dfrac{4}{9} : \dfrac{4}{5}$$.
+A: $$\dfrac{16}{45}$$
+B: $$\dfrac{9}{5}$$
+C: $$\dfrac{5}{9}$$
+D: $$\dfrac{45}{16}$$
+POPRAWNA: C
+@KONIEC
+@WERSJA 7
+Oblicz $$\dfrac{5}{7} : \dfrac{5}{8}$$.
+A: $$\dfrac{7}{8}$$
+B: $$\dfrac{25}{56}$$
+C: $$\dfrac{56}{25}$$
+D: $$\dfrac{8}{7}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 8
+Oblicz $$\dfrac{2}{3} : \dfrac{3}{8}$$.
+A: $$\dfrac{1}{4}$$
+B: $$\dfrac{16}{9}$$
+C: $$4$$
+D: $$\dfrac{9}{16}$$
+POPRAWNA: B
+@KONIEC
+@WERSJA 9
+Oblicz $$\dfrac{3}{4} : \dfrac{4}{9}$$.
+A: $$\dfrac{1}{3}$$
+B: $$\dfrac{16}{27}$$
+C: $$3$$
+D: $$\dfrac{27}{16}$$
+POPRAWNA: D
+@KONIEC
+@WERSJA 10
+Oblicz $$\dfrac{2}{5} : \dfrac{5}{7}$$.
+A: $$\dfrac{25}{14}$$
+B: $$\dfrac{7}{2}$$
+C: $$\dfrac{2}{7}$$
+D: $$\dfrac{14}{25}$$
+POPRAWNA: D
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE PF
+@WERSJA 1
+W pudełku jest 18 kredek. Czerwone kredki stanowią $$\dfrac{2}{3}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 6 czerwonych kredek. | F
+2: Niebieskie kredki stanowią $$\dfrac{1}{3}$$ wszystkich kredek. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 2
+W pudełku jest 28 kredek. Czerwone kredki stanowią $$\dfrac{3}{4}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 21 czerwonych kredek. | P
+2: Niebieskie kredki stanowią $$\dfrac{1}{4}$$ wszystkich kredek. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 3
+W pudełku jest 40 kredek. Czerwone kredki stanowią $$\dfrac{2}{5}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 8 czerwonych kredek. | F
+2: Niebieskie kredki stanowią $$\dfrac{2}{5}$$ wszystkich kredek. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 4
+W pudełku jest 54 kredek. Czerwone kredki stanowią $$\dfrac{5}{6}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 45 czerwonych kredek. | P
+2: Niebieskie kredki stanowią $$\dfrac{5}{6}$$ wszystkich kredek. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 5
+W pudełku jest 70 kredek. Czerwone kredki stanowią $$\dfrac{3}{7}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 10 czerwonych kredek. | F
+2: Niebieskie kredki stanowią $$\dfrac{4}{7}$$ wszystkich kredek. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 6
+W pudełku jest 55 kredek. Czerwone kredki stanowią $$\dfrac{4}{5}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 44 czerwonych kredek. | P
+2: Niebieskie kredki stanowią $$\dfrac{1}{5}$$ wszystkich kredek. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 7
+W pudełku jest 96 kredek. Czerwone kredki stanowią $$\dfrac{5}{8}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 12 czerwonych kredek. | F
+2: Niebieskie kredki stanowią $$\dfrac{5}{8}$$ wszystkich kredek. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 8
+W pudełku jest 104 kredek. Czerwone kredki stanowią $$\dfrac{3}{8}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 39 czerwonych kredek. | P
+2: Niebieskie kredki stanowią $$\dfrac{3}{8}$$ wszystkich kredek. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 9
+W pudełku jest 126 kredek. Czerwone kredki stanowią $$\dfrac{4}{9}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 14 czerwonych kredek. | F
+2: Niebieskie kredki stanowią $$\dfrac{5}{9}$$ wszystkich kredek. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 10
+W pudełku jest 105 kredek. Czerwone kredki stanowią $$\dfrac{5}{7}$$ wszystkich kredek, a pozostałe są niebieskie. Oceń prawdziwość zdań.
+1: W pudełku jest 75 czerwonych kredek. | P
+2: Niebieskie kredki stanowią $$\dfrac{2}{7}$$ wszystkich kredek. | P
+POPRAWNA: PP
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE PF
+@WERSJA 1
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{2}{3}$$ i $$\dfrac{5}{6}$$ jest równy 1. | F
+2: Iloraz $$\dfrac{5}{6} : \dfrac{2}{3}$$ jest większy od $$\dfrac{5}{6}$$. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 2
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{3}{4}$$ i $$\dfrac{3}{7}$$ jest równy 1. | F
+2: Iloraz $$\dfrac{3}{7} : \dfrac{3}{4}$$ jest mniejszy od $$\dfrac{3}{7}$$. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 3
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{2}{5}$$ i $$\dfrac{5}{2}$$ jest równy 1. | P
+2: Iloraz $$\dfrac{4}{5} : \dfrac{2}{5}$$ jest większy od $$\dfrac{4}{5}$$. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 4
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{5}{6}$$ i $$\dfrac{6}{5}$$ jest równy 1. | P
+2: Iloraz $$\dfrac{5}{8} : \dfrac{5}{6}$$ jest mniejszy od $$\dfrac{5}{8}$$. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 5
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{3}{7}$$ i $$\dfrac{3}{8}$$ jest równy 1. | F
+2: Iloraz $$\dfrac{3}{8} : \dfrac{3}{7}$$ jest większy od $$\dfrac{3}{8}$$. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 6
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{4}{5}$$ i $$\dfrac{4}{9}$$ jest równy 1. | F
+2: Iloraz $$\dfrac{4}{9} : \dfrac{4}{5}$$ jest mniejszy od $$\dfrac{4}{9}$$. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 7
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{5}{8}$$ i $$\dfrac{8}{5}$$ jest równy 1. | P
+2: Iloraz $$\dfrac{5}{7} : \dfrac{5}{8}$$ jest większy od $$\dfrac{5}{7}$$. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 8
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{3}{8}$$ i $$\dfrac{8}{3}$$ jest równy 1. | P
+2: Iloraz $$\dfrac{2}{3} : \dfrac{3}{8}$$ jest mniejszy od $$\dfrac{2}{3}$$. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 9
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{4}{9}$$ i $$\dfrac{3}{4}$$ jest równy 1. | F
+2: Iloraz $$\dfrac{3}{4} : \dfrac{4}{9}$$ jest większy od $$\dfrac{3}{4}$$. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 10
+Oceń prawdziwość zdań.
+1: Iloczyn liczb $$\dfrac{5}{7}$$ i $$\dfrac{2}{5}$$ jest równy 1. | F
+2: Iloraz $$\dfrac{2}{5} : \dfrac{5}{7}$$ jest mniejszy od $$\dfrac{2}{5}$$. | F
+POPRAWNA: FF
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE LUKI
+@WERSJA 1
+Trasa wycieczki ma 24 km. Przed przerwą uczniowie przeszli $$\dfrac{5}{6}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 20
+B: 4
+C: 4
+D: 20
+POPRAWNA: AC
+@KONIEC
+@WERSJA 2
+Trasa wycieczki ma 35 km. Przed przerwą uczniowie przeszli $$\dfrac{3}{7}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 5
+B: 15
+C: 15
+D: 20
+POPRAWNA: BD
+@KONIEC
+@WERSJA 3
+Trasa wycieczki ma 30 km. Przed przerwą uczniowie przeszli $$\dfrac{4}{5}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 6
+B: 24
+C: 6
+D: 24
+POPRAWNA: BC
+@KONIEC
+@WERSJA 4
+Trasa wycieczki ma 56 km. Przed przerwą uczniowie przeszli $$\dfrac{5}{8}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 7
+B: 35
+C: 21
+D: 35
+POPRAWNA: BC
+@KONIEC
+@WERSJA 5
+Trasa wycieczki ma 64 km. Przed przerwą uczniowie przeszli $$\dfrac{3}{8}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 8
+B: 24
+C: 40
+D: 24
+POPRAWNA: BC
+@KONIEC
+@WERSJA 6
+Trasa wycieczki ma 81 km. Przed przerwą uczniowie przeszli $$\dfrac{4}{9}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 36
+B: 9
+C: 36
+D: 45
+POPRAWNA: AD
+@KONIEC
+@WERSJA 7
+Trasa wycieczki ma 70 km. Przed przerwą uczniowie przeszli $$\dfrac{5}{7}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 10
+B: 50
+C: 50
+D: 20
+POPRAWNA: BD
+@KONIEC
+@WERSJA 8
+Trasa wycieczki ma 33 km. Przed przerwą uczniowie przeszli $$\dfrac{2}{3}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 22
+B: 11
+C: 11
+D: 22
+POPRAWNA: AC
+@KONIEC
+@WERSJA 9
+Trasa wycieczki ma 48 km. Przed przerwą uczniowie przeszli $$\dfrac{3}{4}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 12
+B: 36
+C: 36
+D: 12
+POPRAWNA: BD
+@KONIEC
+@WERSJA 10
+Trasa wycieczki ma 65 km. Przed przerwą uczniowie przeszli $$\dfrac{2}{5}$$ całej trasy. Uzupełnij zdania.
+---
+Przed przerwą uczniowie przeszli [[AB]] km.
+---
+Do końca trasy pozostało im [[CD]] km.
+A: 13
+B: 26
+C: 26
+D: 39
+POPRAWNA: BD
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE LUKI
+@WERSJA 1
+Do każdego z 2 dzbanków wlano po $$\dfrac{2}{3}$$ litra soku. Cały sok rozlano po równo do 4 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{4}{3}$$
+B: $$\dfrac{1}{3}$$
+C: $$\dfrac{1}{3}$$
+D: $$\dfrac{1}{6}$$
+POPRAWNA: AC
+@KONIEC
+@WERSJA 2
+Do każdego z 3 dzbanków wlano po $$\dfrac{3}{4}$$ litra soku. Cały sok rozlano po równo do 6 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{1}{4}$$
+B: $$\dfrac{9}{4}$$
+C: $$\dfrac{1}{8}$$
+D: $$\dfrac{3}{8}$$
+POPRAWNA: BD
+@KONIEC
+@WERSJA 3
+Do każdego z 4 dzbanków wlano po $$\dfrac{2}{5}$$ litra soku. Cały sok rozlano po równo do 8 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{1}{10}$$
+B: $$\dfrac{8}{5}$$
+C: $$\dfrac{1}{20}$$
+D: $$\dfrac{1}{5}$$
+POPRAWNA: BD
+@KONIEC
+@WERSJA 4
+Do każdego z 5 dzbanków wlano po $$\dfrac{5}{6}$$ litra soku. Cały sok rozlano po równo do 10 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{25}{6}$$
+B: $$\dfrac{1}{6}$$
+C: $$\dfrac{5}{12}$$
+D: $$\dfrac{1}{12}$$
+POPRAWNA: AC
+@KONIEC
+@WERSJA 5
+Do każdego z 2 dzbanków wlano po $$\dfrac{3}{7}$$ litra soku. Cały sok rozlano po równo do 4 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{3}{14}$$
+B: $$\dfrac{6}{7}$$
+C: $$\dfrac{3}{14}$$
+D: $$\dfrac{3}{28}$$
+POPRAWNA: BC
+@KONIEC
+@WERSJA 6
+Do każdego z 3 dzbanków wlano po $$\dfrac{4}{5}$$ litra soku. Cały sok rozlano po równo do 6 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{4}{15}$$
+B: $$\dfrac{12}{5}$$
+C: $$\dfrac{2}{15}$$
+D: $$\dfrac{2}{5}$$
+POPRAWNA: BD
+@KONIEC
+@WERSJA 7
+Do każdego z 4 dzbanków wlano po $$\dfrac{5}{8}$$ litra soku. Cały sok rozlano po równo do 8 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{5}{2}$$
+B: $$\dfrac{5}{32}$$
+C: $$\dfrac{5}{16}$$
+D: $$\dfrac{5}{64}$$
+POPRAWNA: AC
+@KONIEC
+@WERSJA 8
+Do każdego z 5 dzbanków wlano po $$\dfrac{3}{8}$$ litra soku. Cały sok rozlano po równo do 10 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{15}{8}$$
+B: $$\dfrac{3}{40}$$
+C: $$\dfrac{3}{80}$$
+D: $$\dfrac{3}{16}$$
+POPRAWNA: AD
+@KONIEC
+@WERSJA 9
+Do każdego z 2 dzbanków wlano po $$\dfrac{4}{9}$$ litra soku. Cały sok rozlano po równo do 4 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{2}{9}$$
+B: $$\dfrac{8}{9}$$
+C: $$\dfrac{1}{9}$$
+D: $$\dfrac{2}{9}$$
+POPRAWNA: BD
+@KONIEC
+@WERSJA 10
+Do każdego z 3 dzbanków wlano po $$\dfrac{5}{7}$$ litra soku. Cały sok rozlano po równo do 6 szklanek. Uzupełnij zdania.
+---
+W dzbankach było łącznie [[AB]] l soku.
+---
+Do każdej szklanki trafiło [[CD]] l soku.
+A: $$\dfrac{15}{7}$$
+B: $$\dfrac{5}{21}$$
+C: $$\dfrac{5}{42}$$
+D: $$\dfrac{5}{14}$$
+POPRAWNA: AD
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE UZ
+@WERSJA 1
+Czy wynik działania $$\dfrac{2}{3} : \dfrac{5}{6}$$ jest równy wynikowi działania $$\dfrac{2}{3} \cdot \dfrac{6}{5}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Dzielenie przez $$\dfrac{5}{6}$$ można zastąpić mnożeniem przez $$\dfrac{5}{6}$$.
+2: Dzielenie przez $$\dfrac{5}{6}$$ można zastąpić mnożeniem przez $$\dfrac{6}{5}$$.
+3: Dzielenie przez $$\dfrac{5}{6}$$ można zastąpić mnożeniem przez $$\dfrac{3}{2}$$.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 2
+Czy wynik działania $$\dfrac{3}{4} : \dfrac{3}{7}$$ jest równy wynikowi działania $$\dfrac{3}{4} \cdot \dfrac{3}{7}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Dzielenie przez $$\dfrac{3}{7}$$ można zastąpić mnożeniem przez $$\dfrac{7}{3}$$.
+2: Dzielenie przez $$\dfrac{3}{7}$$ można zastąpić mnożeniem przez $$\dfrac{3}{7}$$.
+3: Dzielenie przez $$\dfrac{3}{7}$$ można zastąpić mnożeniem przez $$\dfrac{4}{3}$$.
+POPRAWNA: A1
+@KONIEC
+@WERSJA 3
+Czy wynik działania $$\dfrac{2}{5} : \dfrac{4}{5}$$ jest równy wynikowi działania $$\dfrac{2}{5} \cdot \dfrac{5}{4}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Dzielenie przez $$\dfrac{4}{5}$$ można zastąpić mnożeniem przez $$\dfrac{5}{2}$$.
+2: Dzielenie przez $$\dfrac{4}{5}$$ można zastąpić mnożeniem przez $$\dfrac{5}{4}$$.
+3: Dzielenie przez $$\dfrac{4}{5}$$ można zastąpić mnożeniem przez $$\dfrac{4}{5}$$.
+POPRAWNA: B2
+@KONIEC
+@WERSJA 4
+Czy wynik działania $$\dfrac{5}{6} : \dfrac{5}{8}$$ jest równy wynikowi działania $$\dfrac{5}{6} \cdot \dfrac{5}{8}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Dzielenie przez $$\dfrac{5}{8}$$ można zastąpić mnożeniem przez $$\dfrac{6}{5}$$.
+2: Dzielenie przez $$\dfrac{5}{8}$$ można zastąpić mnożeniem przez $$\dfrac{8}{5}$$.
+3: Dzielenie przez $$\dfrac{5}{8}$$ można zastąpić mnożeniem przez $$\dfrac{5}{8}$$.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 5
+Czy wynik działania $$\dfrac{3}{7} : \dfrac{3}{8}$$ jest równy wynikowi działania $$\dfrac{3}{7} \cdot \dfrac{8}{3}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Dzielenie przez $$\dfrac{3}{8}$$ można zastąpić mnożeniem przez $$\dfrac{7}{3}$$.
+2: Dzielenie przez $$\dfrac{3}{8}$$ można zastąpić mnożeniem przez $$\dfrac{8}{3}$$.
+3: Dzielenie przez $$\dfrac{3}{8}$$ można zastąpić mnożeniem przez $$\dfrac{3}{8}$$.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 6
+Czy wynik działania $$\dfrac{4}{5} : \dfrac{4}{9}$$ jest równy wynikowi działania $$\dfrac{4}{5} \cdot \dfrac{4}{9}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Dzielenie przez $$\dfrac{4}{9}$$ można zastąpić mnożeniem przez $$\dfrac{5}{4}$$.
+2: Dzielenie przez $$\dfrac{4}{9}$$ można zastąpić mnożeniem przez $$\dfrac{4}{9}$$.
+3: Dzielenie przez $$\dfrac{4}{9}$$ można zastąpić mnożeniem przez $$\dfrac{9}{4}$$.
+POPRAWNA: B3
+@KONIEC
+@WERSJA 7
+Czy wynik działania $$\dfrac{5}{8} : \dfrac{5}{7}$$ jest równy wynikowi działania $$\dfrac{5}{8} \cdot \dfrac{7}{5}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Dzielenie przez $$\dfrac{5}{7}$$ można zastąpić mnożeniem przez $$\dfrac{8}{5}$$.
+2: Dzielenie przez $$\dfrac{5}{7}$$ można zastąpić mnożeniem przez $$\dfrac{7}{5}$$.
+3: Dzielenie przez $$\dfrac{5}{7}$$ można zastąpić mnożeniem przez $$\dfrac{5}{7}$$.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 8
+Czy wynik działania $$\dfrac{3}{8} : \dfrac{2}{3}$$ jest równy wynikowi działania $$\dfrac{3}{8} \cdot \dfrac{2}{3}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Dzielenie przez $$\dfrac{2}{3}$$ można zastąpić mnożeniem przez $$\dfrac{2}{3}$$.
+2: Dzielenie przez $$\dfrac{2}{3}$$ można zastąpić mnożeniem przez $$\dfrac{8}{3}$$.
+3: Dzielenie przez $$\dfrac{2}{3}$$ można zastąpić mnożeniem przez $$\dfrac{3}{2}$$.
+POPRAWNA: B3
+@KONIEC
+@WERSJA 9
+Czy wynik działania $$\dfrac{4}{9} : \dfrac{3}{4}$$ jest równy wynikowi działania $$\dfrac{4}{9} \cdot \dfrac{4}{3}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Dzielenie przez $$\dfrac{3}{4}$$ można zastąpić mnożeniem przez $$\dfrac{4}{3}$$.
+2: Dzielenie przez $$\dfrac{3}{4}$$ można zastąpić mnożeniem przez $$\dfrac{9}{4}$$.
+3: Dzielenie przez $$\dfrac{3}{4}$$ można zastąpić mnożeniem przez $$\dfrac{3}{4}$$.
+POPRAWNA: A1
+@KONIEC
+@WERSJA 10
+Czy wynik działania $$\dfrac{5}{7} : \dfrac{2}{5}$$ jest równy wynikowi działania $$\dfrac{5}{7} \cdot \dfrac{2}{5}$$? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Dzielenie przez $$\dfrac{2}{5}$$ można zastąpić mnożeniem przez $$\dfrac{2}{5}$$.
+2: Dzielenie przez $$\dfrac{2}{5}$$ można zastąpić mnożeniem przez $$\dfrac{7}{5}$$.
+3: Dzielenie przez $$\dfrac{2}{5}$$ można zastąpić mnożeniem przez $$\dfrac{5}{2}$$.
+POPRAWNA: A3
+@KONIEC
+@KONIEC_ZADANIA
